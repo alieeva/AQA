@@ -1,0 +1,27 @@
+package HomeWork_2;
+
+public class Rectangle {
+    int width;
+    int height;
+
+    Rectangle(int someWidth, int someHeight){
+        this.width = someWidth;
+        this.height = someHeight;
+    }
+    int getWidth(){
+        return width;
+    }
+    int getHeight(){
+        return height;
+    }
+    void setWidth(int newWidtn){
+        this.width = newWidtn;
+    }
+    public int calculateArea(){
+        return width*height;
+    }
+    void print(){
+        System.out.println("Площадь прямоугольника = " + calculateArea() );
+    }
+
+}

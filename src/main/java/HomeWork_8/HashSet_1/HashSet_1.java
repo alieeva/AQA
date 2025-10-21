@@ -1,0 +1,14 @@
+package HomeWork_8.HashSet_1;
+
+import java.util.HashSet;
+
+public class HashSet_1 {
+    private HashSet<Integer> numbers = new HashSet<>();
+
+    public void addNumber(int n){
+        numbers.add(n);
+    }
+    public void print(){
+        System.out.println(numbers);
+    }
+}
